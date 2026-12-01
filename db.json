@@ -91,33 +91,33 @@
       "key": "s20"
     },
     {
-      "name": "体育",
-      "api": "https://jsnzkpg.de5.net/t4.json",
-      "key": "s21"
-    },
-    {
       "name": "光速资源",
       "api": "https://api.guangsuapi.com/api.php/provide/vod",
-      "key": "s22"
+      "key": "s21"
     },
     {
       "name": "分享爬虫",
       "api": "https://dy.7772888.xyz/api.php/tvbox",
-      "key": "s23"
+      "key": "s22"
     },
     {
       "name": "分享迷你",
       "api": "http://qp.69mini.com/api.php/provide/vod",
-      "key": "s24"
+      "key": "s23"
     },
     {
       "name": "嘿嘿资源",
       "api": "https://api.heiapi.cc/api.php/provide/vod",
-      "key": "s25"
+      "key": "s24"
     },
     {
       "name": "大众影视",
       "api": "https://cdn.dzzyapi.com/api.php/provide/vod",
+      "key": "s25"
+    },
+    {
+      "name": "天堂资源",
+      "api": "https://api.dyttcj.com/api.php/provide/vod",
       "key": "s26"
     },
     {
