@@ -11,53 +11,53 @@
       "key": "s10"
     },
     {
+      "name": "量子资源2",
+      "api": "https://lzizy1.com/api.php/provide/vod",
+      "key": "s100"
+    },
+    {
+      "name": "量子资源2",
+      "api": "https://cj.lzcaiji.com/api.php/provide/vod",
+      "key": "s101"
+    },
+    {
       "name": "金鹰",
       "api": "https://jyzyapi.com/api.php/provide/vod",
-      "key": "s100"
+      "key": "s102"
     },
     {
       "name": "金鹰点播",
       "api": "https://jinyingzy.com/api.php/provide/vod",
-      "key": "s101"
+      "key": "s103"
     },
     {
       "name": "闪电二号",
       "api": "https://shandianzy.com/api.php/provide/vod",
-      "key": "s102"
+      "key": "s104"
     },
     {
       "name": "闪电资源",
       "api": "http://sdzyapi.com/api.php/provide/vod",
-      "key": "s103"
+      "key": "s105"
     },
     {
       "name": "闪电资源2",
       "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
-      "key": "s104"
+      "key": "s106"
     },
     {
       "name": "非凡",
       "api": "http://ffzy.tv/api.php/provide/vod",
-      "key": "s105"
+      "key": "s107"
     },
     {
       "name": "非凡2",
       "api": "https://api.ffzyapi.com/api.php/provide/vod",
-      "key": "s106"
+      "key": "s108"
     },
     {
       "name": "非凡资源",
       "api": "http://ffzy1.tv/api.php/provide/vod",
-      "key": "s107"
-    },
-    {
-      "name": "非凡资源2",
-      "api": "https://cj.ffzyapi.com/api.php/provide/vod",
-      "key": "s108"
-    },
-    {
-      "name": "非凡镜像",
-      "api": "http://ffzy5.tv/api.php/provide/vod",
       "key": "s109"
     },
     {
@@ -66,29 +66,39 @@
       "key": "s11"
     },
     {
+      "name": "非凡资源2",
+      "api": "https://cj.ffzyapi.com/api.php/provide/vod",
+      "key": "s110"
+    },
+    {
+      "name": "非凡镜像",
+      "api": "http://ffzy5.tv/api.php/provide/vod",
+      "key": "s111"
+    },
+    {
       "name": "魔法",
       "api": "http://madouse.la/api.php/provide/vod",
-      "key": "s110"
+      "key": "s112"
     },
     {
       "name": "魔都",
       "api": "https://caiji.moduapi.cc/api.php/provide/vod",
-      "key": "s111"
+      "key": "s113"
     },
     {
       "name": "魔都影视",
       "api": "https://www.mdzyapi.com/api.php/provide/vod",
-      "key": "s112"
+      "key": "s114"
     },
     {
       "name": "魔都资源2",
       "api": "https://www.moduzy.com/api.php/provide/vod",
-      "key": "s113"
+      "key": "s115"
     },
     {
       "name": "黑色影视",
       "api": "https://heiliaozyapi.com/api.php/provide/vod",
-      "key": "s114"
+      "key": "s116"
     },
     {
       "name": "DD资源",
@@ -201,7 +211,7 @@
       "key": "s31"
     },
     {
-      "name": "大众影视",
+      "name": "大众",
       "api": "https://cdn.dzzyapi.com/api.php/provide/vod",
       "key": "s32"
     },
@@ -306,13 +316,13 @@
       "key": "s50"
     },
     {
-      "name": "无尽资源2",
-      "api": "https://api.wujinapi.net/api.php/provide/vod",
+      "name": "无尽资源3",
+      "api": "https://api.wujinwszy.net/api.php/provide/vod",
       "key": "s51"
     },
     {
-      "name": "无尽资源3",
-      "api": "https://api.wujinwszy.net/api.php/provide/vod",
+      "name": "无尽采集",
+      "api": "https://api.wujinapi.net/api.php/provide/vod",
       "key": "s52"
     },
     {
@@ -336,18 +346,18 @@
       "key": "s56"
     },
     {
-      "name": "杏吧",
-      "api": "https://xingba222.com/api.php/provide/vod",
+      "name": "最大",
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
       "key": "s57"
     },
     {
-      "name": "极品",
-      "api": "https://jipinvip.com/api.php/provide/vod",
+      "name": "最大点播",
+      "api": "http://zuidazy.me/api.php/provide/vod",
       "key": "s58"
     },
     {
-      "name": "极速",
-      "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
+      "name": "杏吧",
+      "api": "https://xingba222.com/api.php/provide/vod",
       "key": "s59"
     },
     {
@@ -356,53 +366,53 @@
       "key": "s6"
     },
     {
+      "name": "极品",
+      "api": "https://jipinvip.com/api.php/provide/vod",
+      "key": "s60"
+    },
+    {
+      "name": "极速",
+      "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
+      "key": "s61"
+    },
+    {
       "name": "极速2",
       "api": "https://jszyapicj.com/api.php/provide/vod",
-      "key": "s60"
+      "key": "s62"
     },
     {
       "name": "极速二号",
       "api": "http://www.jisuziyuan.com/api.php/provide/vod",
-      "key": "s61"
+      "key": "s63"
     },
     {
       "name": "极速零一",
       "api": "https://ww96.taiee.xyz/api.php/provide/vod",
-      "key": "s62"
+      "key": "s64"
     },
     {
       "name": "桃花",
       "api": "https://thzy1.me/api.php/provide/vod",
-      "key": "s63"
+      "key": "s65"
     },
     {
       "name": "森林",
       "api": "https://slapibf.com/api.php/provide/vod/?ac=list",
-      "key": "s64"
+      "key": "s66"
     },
     {
       "name": "樱花",
       "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-      "key": "s65"
+      "key": "s67"
     },
     {
       "name": "步步高资源",
       "api": "https://api.yparse.com/api/json",
-      "key": "s66"
+      "key": "s68"
     },
     {
       "name": "滴滴",
       "api": "https://api.ddapi.cc/api.php/provide/vod/?ac=list",
-      "key": "s67"
-    },
-    {
-      "name": "火速资源",
-      "api": "https://api.huosuapi.cc/api.php/provide/vod",
-      "key": "s68"
-    },
-    {
-      "name": "烂大街",
-      "api": "https://www.huyaapi.com/api.php/provide/vod",
       "key": "s69"
     },
     {
@@ -411,53 +421,53 @@
       "key": "s7"
     },
     {
+      "name": "火速资源",
+      "api": "https://api.huosuapi.cc/api.php/provide/vod",
+      "key": "s70"
+    },
+    {
+      "name": "烂大街",
+      "api": "https://www.huyaapi.com/api.php/provide/vod",
+      "key": "s71"
+    },
+    {
       "name": "爱奇艺",
       "api": "https://iqiyizyapi.com/api.php/provide/vod",
-      "key": "s70"
+      "key": "s72"
     },
     {
       "name": "牛牛资源",
       "api": "https://api.niuniuzy.me/api.php/provide/vod",
-      "key": "s71"
+      "key": "s73"
     },
     {
       "name": "玉兔",
       "api": "https://apiyutu.com/api.php/provide/vod/?ac=list",
-      "key": "s72"
+      "key": "s74"
     },
     {
       "name": "玉兔资源",
       "api": "https://yutuzy3.com/api.php/provide/vod/?ac=list",
-      "key": "s73"
+      "key": "s75"
     },
     {
       "name": "番茄",
       "api": "https://fqzy.me//api.php/provide/vod",
-      "key": "s74"
+      "key": "s76"
     },
     {
       "name": "百度资源",
       "api": "https://api.apibdzy.com/api.php/provide/vod",
-      "key": "s75"
+      "key": "s77"
     },
     {
       "name": "第一资源",
       "api": "https://caiji.diyizy.net/api.php/provide/vod",
-      "key": "s76"
+      "key": "s78"
     },
     {
       "name": "精品下",
       "api": "http://www.jingpinx.com/api.php/provide/vod/?ac=list",
-      "key": "s77"
-    },
-    {
-      "name": "红牛资源",
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod",
-      "key": "s78"
-    },
-    {
-      "name": "红牛资源3",
-      "api": "https://www.hongniuzy3.com/api.php/provide/vod",
       "key": "s79"
     },
     {
@@ -466,53 +476,53 @@
       "key": "s8"
     },
     {
+      "name": "素博资源",
+      "api": "https://subocaiji.com/api.php/provide/vod",
+      "key": "s80"
+    },
+    {
+      "name": "红牛资源",
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+      "key": "s81"
+    },
+    {
+      "name": "红牛资源3",
+      "api": "https://www.hongniuzy3.com/api.php/provide/vod",
+      "key": "s82"
+    },
+    {
       "name": "老色逼",
       "api": "https://apilsbzy1.com/api.php/provide/vod/?ac=list",
-      "key": "s80"
+      "key": "s83"
     },
     {
       "name": "聚合",
       "api": "http://150.109.94.44:1112/api.php/provide/vod",
-      "key": "s81"
+      "key": "s84"
     },
     {
       "name": "色猫",
       "api": "https://caiji.semaozy.net/inc/apijson_vod.php",
-      "key": "s82"
+      "key": "s85"
     },
     {
       "name": "艾旦影视",
       "api": "https://lovedan.net/api.php/provide/vod",
-      "key": "s83"
+      "key": "s86"
     },
     {
       "name": "芒果资源",
       "api": "https://caiji.mgzyapi.com/api.php/provide/vod",
-      "key": "s84"
+      "key": "s87"
     },
     {
       "name": "茅台影视",
       "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
-      "key": "s85"
+      "key": "s88"
     },
     {
       "name": "虎牙资源",
       "api": "https://huyazy.net/api.php/provide/vod",
-      "key": "s86"
-    },
-    {
-      "name": "蝙蝠",
-      "api": "http://api.11bat.com/api.php/provide/vod",
-      "key": "s87"
-    },
-    {
-      "name": "西瓜资源",
-      "api": "https://caiji.xgzyapi.com/api.php/provide/vod",
-      "key": "s88"
-    },
-    {
-      "name": "西瓜资源2",
-      "api": "https://xiguazy.tv/api.php/provide/vod",
       "key": "s89"
     },
     {
@@ -521,53 +531,53 @@
       "key": "s9"
     },
     {
+      "name": "蝙蝠",
+      "api": "http://api.11bat.com/api.php/provide/vod",
+      "key": "s90"
+    },
+    {
+      "name": "西瓜资源",
+      "api": "https://caiji.xgzyapi.com/api.php/provide/vod",
+      "key": "s91"
+    },
+    {
+      "name": "西瓜资源2",
+      "api": "https://xiguazy.tv/api.php/provide/vod",
+      "key": "s92"
+    },
+    {
       "name": "豪华资源",
       "api": "https://hhzyapi.com/api.php/provide/vod",
-      "key": "s90"
+      "key": "s93"
     },
     {
       "name": "越南",
       "api": "https://vnzyz.com/api.php/provide/vod/?ac=list",
-      "key": "s91"
-    },
-    {
-      "name": "速博资源",
-      "api": "https://subocaiji.com/api.php/provide/vod",
-      "key": "s92"
+      "key": "s94"
     },
     {
       "name": "速播",
       "api": "https://subocj.com/api.php/provide/vod",
-      "key": "s93"
+      "key": "s95"
     },
     {
       "name": "采集",
       "api": "https://api.wsyzy.net/api.php/provide/vod",
-      "key": "s94"
+      "key": "s96"
     },
     {
       "name": "量子",
       "api": "https://lzzyapi.com/api.php/provide/vod",
-      "key": "s95"
+      "key": "s97"
     },
     {
       "name": "量子二号",
       "api": "https://lzizy8.com/api.php/provide/vod",
-      "key": "s96"
+      "key": "s98"
     },
     {
       "name": "量子资源",
       "api": "http://cj.lziapi.com/api.php/provide/vod",
-      "key": "s97"
-    },
-    {
-      "name": "量子资源2",
-      "api": "https://lzizy1.com/api.php/provide/vod",
-      "key": "s98"
-    },
-    {
-      "name": "量子资源2",
-      "api": "https://cj.lzcaiji.com/api.php/provide/vod",
       "key": "s99"
     }
   ]
