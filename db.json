@@ -326,13 +326,13 @@
       "key": "s51"
     },
     {
-      "name": "无尽资源3",
-      "api": "https://api.wujinwszy.net/api.php/provide/vod",
+      "name": "无尽资源2",
+      "api": "https://api.wujinapi.net/api.php/provide/vod",
       "key": "s52"
     },
     {
-      "name": "无尽采集",
-      "api": "https://api.wujinapi.net/api.php/provide/vod",
+      "name": "无尽资源3",
+      "api": "https://api.wujinwszy.net/api.php/provide/vod",
       "key": "s53"
     },
     {
@@ -486,48 +486,48 @@
       "key": "s80"
     },
     {
-      "name": "素博资源",
-      "api": "https://subocaiji.com/api.php/provide/vod",
-      "key": "s81"
-    },
-    {
       "name": "红牛资源",
       "api": "https://www.hongniuzy2.com/api.php/provide/vod",
-      "key": "s82"
+      "key": "s81"
     },
     {
       "name": "红牛资源3",
       "api": "https://www.hongniuzy3.com/api.php/provide/vod",
-      "key": "s83"
+      "key": "s82"
     },
     {
       "name": "老色逼",
       "api": "https://apilsbzy1.com/api.php/provide/vod/?ac=list",
-      "key": "s84"
+      "key": "s83"
     },
     {
       "name": "聚合",
       "api": "http://150.109.94.44:1112/api.php/provide/vod",
-      "key": "s85"
+      "key": "s84"
     },
     {
       "name": "色猫",
       "api": "https://caiji.semaozy.net/inc/apijson_vod.php",
-      "key": "s86"
+      "key": "s85"
     },
     {
       "name": "艾旦影视",
       "api": "https://lovedan.net/api.php/provide/vod",
-      "key": "s87"
+      "key": "s86"
     },
     {
       "name": "芒果资源",
       "api": "https://caiji.mgzyapi.com/api.php/provide/vod",
-      "key": "s88"
+      "key": "s87"
     },
     {
       "name": "茅台影视",
       "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
+      "key": "s88"
+    },
+    {
+      "name": "虎牙资源",
+      "api": "https://huyazy.net/api.php/provide/vod",
       "key": "s89"
     },
     {
@@ -536,33 +536,33 @@
       "key": "s9"
     },
     {
-      "name": "虎牙资源",
-      "api": "https://huyazy.net/api.php/provide/vod",
-      "key": "s90"
-    },
-    {
       "name": "蝙蝠",
       "api": "http://api.11bat.com/api.php/provide/vod",
-      "key": "s91"
+      "key": "s90"
     },
     {
       "name": "西瓜资源",
       "api": "https://caiji.xgzyapi.com/api.php/provide/vod",
-      "key": "s92"
+      "key": "s91"
     },
     {
       "name": "西瓜资源2",
       "api": "https://xiguazy.tv/api.php/provide/vod",
-      "key": "s93"
+      "key": "s92"
     },
     {
       "name": "豪华资源",
       "api": "https://hhzyapi.com/api.php/provide/vod",
-      "key": "s94"
+      "key": "s93"
     },
     {
       "name": "越南",
       "api": "https://vnzyz.com/api.php/provide/vod/?ac=list",
+      "key": "s94"
+    },
+    {
+      "name": "速博资源",
+      "api": "https://subocaiji.com/api.php/provide/vod",
       "key": "s95"
     },
     {
